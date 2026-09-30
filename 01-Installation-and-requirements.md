@@ -15,12 +15,12 @@ deep-neural-network surrogate models. The repository contains:
 
 ### Common requirements
 
-- Python 3.10 or newer is recommended;
+- Python 3.10 or newer;
 - Python packages:
   - `numpy`
   - `scipy`
   - `dill`
-  - `matplotlib` (required by post-processing and indicator scripts);
+  - `matplotlib` (optional visualization of results);
 
 Platypus and pyrenn are included locally under `thirdParty/`; they do not need
 to be installed separately from PyPI.
@@ -29,15 +29,12 @@ to be installed separately from PyPI.
 
 The CFD example additionally requires:
 
-- OpenFOAM 8, including `blockMesh`, `checkMesh`, `wmake`, and the
-  `RunFunctions` helper;
+- OpenFOAM v8;
 - an OpenFOAM environment script available at
-  `/opt/openfoam8/etc/bashrc`, as referenced by the supplied run scripts; and
-- permission to compile the cost function in
-  `example/convDifShapeOptim/02_ofCodes/`.
+  `/opt/openfoam8/etc/bashrc`, as referenced by the supplied run scripts.
 
 If OpenFOAM is installed elsewhere, update the `source` line in
-[`Allrun-serialAll`](../tree/main/example/convDifShapeOptim/10_baseCase/Allrun-serialAll) and [`Allrun-test`](../tree/main/example/convDifShapeOptim/10_baseCase/Allrun-test) that source the OpenFOAM environment.
+[`Allrun-serialAll`](../tree/main/example/convDifShapeOptim/10_baseCase/Allrun-serialAll) and [`Allrun-test`](../tree/main/example/convDifShapeOptim/10_baseCase/Allrun-test).
 
 ## Installation
 
