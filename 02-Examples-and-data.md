@@ -87,9 +87,9 @@ Each of the five ZDT directories contain:
 - matching `*_hvValues.dat` files: hypervolume histories; and
 - matching `*_igdValues.dat` files: inverted-generational-distance histories.
 
-The available ZDT datasets are [`ZDT1_10`](../data/ZDT1_10),
-[`ZDT2_10`](../data/ZDT2_10), [`ZDT3_10`](../data/ZDT3_10),
-[`ZDT4_02`](../data/ZDT4_02), and [`ZDT6_02`](../data/ZDT6_02).
+The available ZDT datasets are [`ZDT1_10`](../tree/main/data/ZDT1_10),
+[`ZDT2_10`](../tree/main/data/ZDT2_10), [`ZDT3_10`](../tree/main/data/ZDT3_10),
+[`ZDT4_02`](../tree/main/data/ZDT4_02), and [`ZDT6_02`](../tree/main/data/ZDT6_02).
 
 ### CFD data
 
