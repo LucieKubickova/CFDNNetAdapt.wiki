@@ -7,9 +7,9 @@ This page describes how to install the dependencies used by CFDNNetAdapt.
 CFDNNetAdapt combines multi-objective evolutionary optimization with
 deep-neural-network surrogate models. The repository contains:
 
-- the framework implementation in [`src/`](../src/);
+- the framework implementation in [`src/`](../tree/main/src/);
 - local copies of the Platypus MOEA and pyrenn code in
-  [`thirdParty/`](../thirdParty/).
+  [`thirdParty/`](../tree/main/thirdParty/).
 
 ## Requirements
 
@@ -37,7 +37,7 @@ The CFD example additionally requires:
   `example/convDifShapeOptim/02_ofCodes/`.
 
 If OpenFOAM is installed elsewhere, update the `source` line in
-[`Allrun-serialAll`](../example/convDifShapeOptim/10_baseCase/Allrun-serialAll) and [`Allrun-test`](../example/convDifShapeOptim/10_baseCase/Allrun-test) that source the OpenFOAM environment.
+[`Allrun-serialAll`](../tree/main/example/convDifShapeOptim/10_baseCase/Allrun-serialAll) and [`Allrun-test`](../tree/main/example/convDifShapeOptim/10_baseCase/Allrun-test) that source the OpenFOAM environment.
 
 ## Installation
 
