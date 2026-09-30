@@ -27,10 +27,10 @@ cd example/ZDTS/ZDT1_10
 python3 testRun.py
 ```
 
-Other ZDT cases are [`ZDT2_10`](../example/ZDTS/ZDT2_10),
-[`ZDT3_10`](../example/ZDTS/ZDT3_10), [`ZDT4_02`](../example/ZDTS/ZDT4_02),
-and [`ZDT6_02`](../example/ZDTS/ZDT6_02). LZ cases are under
-[`example/LZS/`](../example/LZS/), with function families `LZ1` through `LZ5`,
+Other ZDT cases are [`ZDT2_10`](../tree/main/example/ZDTS/ZDT2_10),
+[`ZDT3_10`](../tree/main/example/ZDTS/ZDT3_10), [`ZDT4_02`](../tree/main/example/ZDTS/ZDT4_02),
+and [`ZDT6_02`](../tree/main/example/ZDTS/ZDT6_02). LZ cases are under
+[`example/LZS/`](../tree/main/example/LZS/), with function families `LZ1` through `LZ5`,
 `LZ7`, `LZ8`, and `LZ9`; each is provided with `_03` and `_10` variants.
 The number following the underscore corresponds to the number of parameters.
 
