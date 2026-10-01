@@ -45,14 +45,14 @@ git clone https://github.com/LucieKubickova/CFDNNetAdapt.git
 cd CFDNNetAdapt
 python3 -m venv .venv
 source .venv/bin/activate
-python -m pip install --upgrade pip
-python -m pip install numpy scipy dill matplotlib
+python3 -m pip install --upgrade pip
+python3 -m pip install numpy scipy dill matplotlib
 ```
 
 Confirm that the Python dependencies and local modules can be imported:
 
 ```bash
-python - <<'PY'
+python3 - <<'PY'
 import dill
 import matplotlib
 import numpy
