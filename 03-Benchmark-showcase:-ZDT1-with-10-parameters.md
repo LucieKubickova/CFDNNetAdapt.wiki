@@ -108,8 +108,8 @@ increases.
 ### Inverted generational distance
 
 The script uses 100 points from the analytical Pareto-optimal set
-$\mathcal{P}_\mathrm{opt}$ and the Pareto-optimal set predicted by DNN
-$\mathcal{P}_\mathrm{dnn}$ to calculate:
+$$\mathcal{P}_\mathrm{opt}$$ and the Pareto-optimal set predicted by DNN
+$$\mathcal{P}_\mathrm{dnn}$$ to calculate:
 
 $$
 \mathrm{IGD} =
@@ -122,8 +122,8 @@ $$
 ### Hypervolume difference
 
 The script uses 3000 points from the analytical Pareto-optimal front
-$\mathcal{O}_\mathrm{opt}$ and the Pareto-optimal front predicted by DNN but
-recalculated by the model $\mathcal{O}_\mathrm{dnn}$ to calculate:
+$$\mathcal{O}_\mathrm{opt}$$ and the Pareto-optimal front predicted by DNN but
+recalculated by the model $$\mathcal{O}_\mathrm{dnn}$$ to calculate:
 
 $$
 \Delta\mathrm{HV} =
