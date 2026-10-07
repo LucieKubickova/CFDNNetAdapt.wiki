@@ -1,7 +1,7 @@
 # Benchmark showcase: ZDT1 with 10 parameters
 
 This section showcases the ten-parameter ZDT1 benchmark supplied in
-[`example/ZDTS/ZDT1_10/`](../example/ZDTS/ZDT1_10/). ZDT1 is a two-objective
+[`example/ZDTS/ZDT1_10/`](../tree/main/example/ZDTS/ZDT1_10/). ZDT1 is a two-objective
 problem and it does not require an external CFD solver.
 
 ## ZDT1 definition
@@ -108,28 +108,28 @@ increases.
 ### Inverted generational distance
 
 The script uses 100 points from the analytical Pareto-optimal set
-$\mathcal{P}^*_\mathrm{opt}$ and the Pareto-optimal set predicted by DNN
-$\mathcal{P}^*_\mathrm{dnn}$ to calculate:
+$\mathcal{P}_\mathrm{opt}$ and the Pareto-optimal set predicted by DNN
+$\mathcal{P}_\mathrm{dnn}$ to calculate:
 
 $$
 \mathrm{IGD} =
-\frac{1}{\lVert\mathcal{P}^*_{\mathrm{opt}}\rVert}
-\sum_{\mathbf{x}\in\mathcal{P}^*_{\mathrm{opt}}}
-\min_{\mathbf{y}\in\mathcal{P}^*_{\mathrm{dnn}}}
+\frac{1}{\lVert\mathcal{P}_\mathrm{opt}\rVert}
+\sum_{\mathbf{x}\in\mathcal{P}_\mathrm{opt}}
+\min_{\mathbf{y}\in\mathcal{P}_\mathrm{dnn}}
 \lVert\mathbf{x}-\mathbf{y}\rVert.
 $$
 
 ### Hypervolume difference
 
 The script uses 3000 points from the analytical Pareto-optimal front
-$\mathcal{O}^*_\mathrm{opt}$ and the Pareto-optimal front predicted by DNN but
-recalculated by the model $\mathcal{O}^*_\mathrm{dnn}$ to calculate:
+$\mathcal{O}_\mathrm{opt}$ and the Pareto-optimal front predicted by DNN but
+recalculated by the model $\mathcal{O}_\mathrm{dnn}$ to calculate:
 
 $$
 \Delta\mathrm{HV} =
-\frac{\mathrm{HV}(\mathcal{O}^*_\mathrm{opt})
--\mathrm{HV}(\mathcal{O}^*_\mathrm{dnn})}
-{\mathrm{HV}(\min(\mathcal{O}^*_\mathrm{opt}))}.
+\frac{\mathrm{HV}(\mathcal{O}_\mathrm{opt})
+-\mathrm{HV}(\mathcal{O}_\mathrm{dnn})}
+{\mathrm{HV}(\min(\mathcal{O}_\mathrm{opt}))}.
 $$
 
 The hypervolume (HV) is calculated using the Platypus hypervolume
