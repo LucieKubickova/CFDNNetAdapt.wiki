@@ -10,7 +10,7 @@ The function is defined in [`src/testFunctions.py`](../tree/main/src/testFunctio
 Its parameters are
 
 $$
-x_i \in [0,1],\quad i = 1,\ldots,n,
+x<sup>i</sup> \in [0,1],\quad i = 1,\ldots,n,
 $$
 
 where $n = 10$ is the number of parameters.
